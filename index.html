@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#062f3a">
+<title>Flight of the Simurgh · Shahnameh</title>
+<meta name="description" content="Fly over Mount Alborz, rescue Zāl and reunite him with his father in this narrated 3D adventure from Ferdowsi’s Shahnameh.">
+<meta property="og:title" content="Flight of the Simurgh · Shahnameh">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Take flight as the Simurgh in three narrated quests through the mountains of ancient Iran. Play in your browser.">
+<meta property="og:image" content="https://farriecodes.github.io/flight-of-the-simurgh/assets/cover.png">
+<meta property="og:image:alt" content="Zāl reaches toward the Simurgh above the mountains.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/quill.svg">
+<link rel="stylesheet" href="flight.css">
+</head>
+<body>
+<audio id="narrator" preload="auto"></audio>
+<canvas id="sky" aria-label="Flight over Mount Alborz"></canvas>
+<header>
+  <div class="status">
+  <button id="journal" title="Quest journal">
+    <i><img src="assets/quill.svg" alt=""></i>
+    <div><small id="chapter"></small><h1></h1><p id="objective"></p></div>
+  </button>
+  <button id="scores" title="High scores" aria-label="High scores">
+    <svg viewBox="0 0 24 24"><path d="M6 3h12v5a6 6 0 0 1-12 0ZM6 5H2q0 7 6 7m10-7h4q0 7-6 7M12 14v5m-4 2h8"/></svg>
+    <span id="points">0 pts</span><span id="gain"></span><span id="best"></span>
+  </button>
+  </div>
+  <nav>
+    <button id="voice" title="Narration" aria-label="Narration"><svg viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 1 1 18 0v2"/><rect x="3" y="12" width="5" height="8" rx="2"/><rect x="16" y="12" width="5" height="8" rx="2"/><path class="slash" d="M3 3l18 18"/></svg></button>
+    <button id="book" title="Storybook" aria-label="Storybook"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg></button>
+    <button id="sound" title="Sound effects" aria-label="Sound effects"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/><path class="slash" d="M3 3l18 18"/></svg></button>
+    <button id="pause" title="Pause (Esc)" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg></button>
+  </nav>
+</header>
+<div id="marks"></div>
+<button id="map" title="Valley map" aria-label="Valley map"><canvas width="360" height="360"></canvas></button>
+<div id="toast" role="status"></div>
+<div id="guide"></div>
+<div id="hint"></div>
+<div id="actions">
+  <button id="call" title="Call (E)"><svg viewBox="0 0 24 24"><path d="M2 5q7 0 10 9Q15 5 22 5q-1 6-7 9l-3 6-3-6Q3 11 2 5Z"/></svg><span>Call</span><kbd>E</kbd></button>
+  <button id="cruise">Fly</button>
+</div>
+<div id="stick"><i></i></div>
+<dialog></dialog>
+<script src="flight.js"></script>
+</body>
+</html>
+
+
