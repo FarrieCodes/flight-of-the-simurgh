@@ -13,7 +13,7 @@
 <meta property="og:image:alt" content="Zāl reaches toward the Simurgh above the mountains.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/quill.svg">
-<link rel="stylesheet" href="flight.css">
+<link rel="stylesheet" href="flight.css?v=2">
 </head>
 <body>
 <audio id="narrator" preload="auto"></audio>
@@ -28,27 +28,39 @@
     <svg viewBox="0 0 24 24"><path d="M6 3h12v5a6 6 0 0 1-12 0ZM6 5H2q0 7 6 7m10-7h4q0 7-6 7M12 14v5m-4 2h8"/></svg>
     <span id="points">0 pts</span><span id="gain"></span><span id="best"></span>
   </button>
+  <div id="checkpoint" role="status" hidden></div>
   </div>
+  <div id="instruments">
   <nav>
     <button id="voice" title="Narration" aria-label="Narration"><svg viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 1 1 18 0v2"/><rect x="3" y="12" width="5" height="8" rx="2"/><rect x="16" y="12" width="5" height="8" rx="2"/><path class="slash" d="M3 3l18 18"/></svg></button>
     <button id="book" title="Storybook" aria-label="Storybook"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg></button>
     <button id="sound" title="Sound effects" aria-label="Sound effects"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/><path class="slash" d="M3 3l18 18"/></svg></button>
     <button id="pause" title="Pause (Esc)" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg></button>
   </nav>
+  <div id="race">
+    <span id="lives" role="img" aria-label="3 lives"></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="14" r="8"/><path d="M12 14V9M9 2h6m-3 0v4m6 2 2-2"/></svg>
+    <span id="timer">0:00</span>
+  </div>
+  </div>
 </header>
 <div id="marks"></div>
 <button id="map" title="Valley map" aria-label="Valley map"><canvas width="360" height="360"></canvas></button>
 <div id="toast" role="status"></div>
 <div id="guide"></div>
 <div id="hint"></div>
+<div id="danger" role="alert" hidden></div>
 <div id="actions">
+  <button id="boost" title="Hold Shift or tap to boost" aria-label="Speed boost">
+    <span class="boostLabel"><svg viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-13h-7z" fill="currentColor"/></svg><span id="boostName">Boost</span> <kbd>Shift</kbd></span>
+    <span id="speed">0 m/s</span>
+    <span class="track"><span id="energy"></span></span>
+  </button>
   <button id="call" title="Call (E)"><svg viewBox="0 0 24 24"><path d="M2 5q7 0 10 9Q15 5 22 5q-1 6-7 9l-3 6-3-6Q3 11 2 5Z"/></svg><span>Call</span><kbd>E</kbd></button>
   <button id="cruise">Fly</button>
 </div>
 <div id="stick"><i></i></div>
 <dialog></dialog>
-<script src="flight.js"></script>
+<script src="flight.js?v=2"></script>
 </body>
 </html>
-
-
